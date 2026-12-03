@@ -10,32 +10,43 @@
   h2 { font-size: 1.2em; margin-top: 1.8em; }
   .muted { color: #6e6e73; }
 </style>
-</head>
 <body>
 <h1>digiwatchr voice – Privacy Policy</h1>
-<p class="muted">Last updated: November 17, 2026</p>
+<p class="muted">Last updated: December 3, 2026</p>
 
 <p>This policy explains how the <strong>digiwatchr voice</strong> app for Apple Watch and iPhone ("the App"), published by ARP Solutions (OPC) Private Limited ("we", "us"), handles your information.</p>
 
 <h2>Summary</h2>
-<p>The App does not collect, upload, sell or share any personal data with us or with third parties. Your recordings stay on your own devices.</p>
+<p>By default, your recordings stay on your own devices. If you turn on <em>Translate new recordings</em>, each recording is sent to our server and to our translation provider, Sarvam AI, to produce English text. We do not sell your data or use it for advertising.</p>
 
 <h2>Microphone and audio recordings</h2>
 <ul>
   <li>The App asks for microphone permission on your Apple Watch, and records audio only after you tap <em>Record</em>.</li>
-  <li>Recordings are saved as audio files in the App's private storage on your Apple Watch.</li>
-  <li>When you tap <em>Send to iPhone</em>, the recording is sent directly from your Watch to the paired iPhone using Apple's WatchConnectivity framework. It is not sent to our servers or anyone else's.</li>
-  <li>Recordings are not transcribed, analysed, or used for advertising.</li>
+  <li>While recording, the App saves the audio as a series of one-minute audio files in the App's private storage on your Apple Watch.</li>
+  <li>When you tap <em>Send to iPhone</em>, recordings are sent directly from your Watch to the paired iPhone using Apple's WatchConnectivity framework.</li>
 </ul>
 
+<h2>English translation (optional)</h2>
+<p>Translation is off until you turn on <em>Translate new recordings</em> in the App's translation settings. When it is on:</p>
+<ul>
+  <li>Each one-minute audio file from new recordings is uploaded over an encrypted (HTTPS) connection to our server.</li>
+  <li>Our server sends the audio to Sarvam AI, which converts the speech into English text and returns it to our server. Sarvam AI processes the audio under its own privacy policy and terms.</li>
+  <li>The English text is sent back to the App. Your Apple Watch then sends it to your paired iPhone automatically using Apple's WatchConnectivity framework.</li>
+  <li><strong>Scam warnings:</strong> our server automatically checks the English text for phrases often used in scams, such as requests to share an OTP, open a link, invest money, apply for a job through a link, or send photos. If it finds one, the App shows a warning on your Watch. This check runs on our server using fixed keyword rules; the text is not sent to anyone else for it. Warnings can miss some scams and can appear a few minutes after the words are spoken, so do not rely on them alone.</li>
+  <li>The App stores an access token for our server in your device's Keychain. This token is used only to authorise uploads; it is not linked to your name or any account. If you enter the server address and token on your iPhone and tap <em>Send settings to Watch</em>, they are sent directly to your paired Apple Watch using WatchConnectivity.</li>
+  <li>We use this audio and text only to provide the translation to you. We do not use it for advertising, profiling or training models.</li>
+</ul>
+<p>You can turn translation off at any time. Recordings made while it is off are not uploaded.</p>
+
 <h2>Sharing</h2>
-<p>A recording leaves your devices only if you choose to share it with the iPhone's Share button. The recipient or app you choose (for example Messages, Mail or Files) then handles it under its own privacy policy.</p>
+<p>Apart from optional translation described above, a recording or its English text leaves your devices only if you choose to share it with the iPhone's Share button. The recipient or app you choose (for example Messages, Mail or Files) then handles it under its own privacy policy.</p>
 
 <h2>Data we do not collect</h2>
-<p>The App contains no analytics, advertising, tracking or crash-reporting SDKs, and it has no user accounts. We do not collect your name, contact details, location, device identifiers or usage data.</p>
+<p>The App contains no analytics, advertising, tracking or crash-reporting SDKs, and it has no user accounts. We do not collect your name, contact details, location or usage data.</p>
 
 <h2>Data retention and deletion</h2>
-<p>Recordings remain on your devices until you delete them. Uninstalling the App from your Apple Watch and iPhone removes the recordings stored by the App on that device.</p>
+<p>Recordings and English text on your devices remain there until you delete them. Uninstalling the App from your Apple Watch and iPhone removes the files stored by the App on that device.</p>
+<p>On our server, each uploaded audio file is deleted once its translation is complete. The English text is kept so the App can retrieve it. All translation data, including any audio whose translation did not complete, is automatically deleted from our server 30 days after upload. To ask us to delete it sooner, contact us at the address below.</p>
 
 <h2>Recording other people</h2>
 <p>If you record conversations or calls that include other people, you are responsible for getting their consent where the law requires it.</p>
